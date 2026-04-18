@@ -1,0 +1,405 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Default module",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [
+    {
+      "name": "Users"
+    },
+    {
+      "name": "Posts"
+    }
+  ],
+  "paths": {
+    "/users": {
+      "post": {
+        "summary": "createUser",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Users"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "name": "Ahmeds",
+                "email": "ahmed@test.coms"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 2,
+                  "name": "Ahmeds",
+                  "email": "ahmed@test.coms",
+                  "created_at": "2026-04-18T13:57:05.177Z",
+                  "updated_at": "2026-04-18T13:57:05.177Z"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "get": {
+        "summary": "getUsers",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Users"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "name": "Ahmed",
+                    "email": "ahmed@test.com",
+                    "created_at": "2026-04-18T13:56:19.649Z",
+                    "updated_at": "2026-04-18T13:56:19.649Z"
+                  },
+                  {
+                    "id": 2,
+                    "name": "Ahmeds",
+                    "email": "ahmed@test.coms",
+                    "created_at": "2026-04-18T13:57:05.177Z",
+                    "updated_at": "2026-04-18T13:57:05.177Z"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/users/1": {
+      "put": {
+        "summary": "updateUser",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Users"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "name": "dina",
+                "email": "dina@test.com"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "name": "dina",
+                  "email": "dina@test.com",
+                  "id": 1,
+                  "created_at": "2026-04-18T13:56:19.649Z",
+                  "updated_at": "2026-04-18T14:00:58.912Z"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "get": {
+        "summary": "getUserbyID",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Users"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 1,
+                  "name": "dina",
+                  "email": "dina@test.com",
+                  "created_at": "2026-04-18T13:56:19.649Z",
+                  "updated_at": "2026-04-18T14:00:58.912Z"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/users/4": {
+      "delete": {
+        "summary": "deleteUser",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Users"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": ""
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/posts": {
+      "post": {
+        "summary": "createPost",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Posts"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "post": {
+                  "title": "My First Post",
+                  "content": "Hello from Rails API",
+                  "user_id": 2
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 1,
+                  "title": "My First Post",
+                  "content": "Hello from Rails API",
+                  "user_id": 2,
+                  "created_at": "2026-04-18T14:05:42.977Z",
+                  "updated_at": "2026-04-18T14:05:42.977Z"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "get": {
+        "summary": "getPosts",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Posts"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "title": "My First Post",
+                    "content": "Hello from Rails API",
+                    "user_id": 2,
+                    "created_at": "2026-04-18T14:05:42.977Z",
+                    "updated_at": "2026-04-18T14:05:42.977Z"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/posts/1": {
+      "put": {
+        "summary": "updatePost",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Posts"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "post": {
+                  "title": "My secsssss Post",
+                  "content": "Hello sssssfrom Rails s API",
+                  "user_id": 2
+                }
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 1,
+                  "title": "My First Post",
+                  "content": "Hello from Rails API",
+                  "user_id": 2,
+                  "created_at": "2026-04-18T14:05:42.977Z",
+                  "updated_at": "2026-04-18T14:05:42.977Z"
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      },
+      "get": {
+        "summary": "getPostByid",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Posts"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 1,
+                  "title": "My secsssss Post",
+                  "content": "Hello sssssfrom Rails s API",
+                  "user_id": 2,
+                  "created_at": "2026-04-18T14:05:42.977Z",
+                  "updated_at": "2026-04-18T14:20:03.605Z"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "delete": {
+        "summary": "deletePost",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Posts"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": ""
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
